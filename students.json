@@ -1,0 +1,17 @@
+[
+    {
+        "student_id": 1,
+        "name": "Rahul",
+        "age": 20
+    },
+    {
+        "student_id": 2,
+        "name": "Mark",
+        "age": 21
+    },
+    {
+        "student_id": 3,
+        "name": "ram",
+        "age": 20
+    }
+]
